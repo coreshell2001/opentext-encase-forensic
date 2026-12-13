@@ -124,3 +124,4 @@ Each case is stored in a case folder containing the case database and evidence f
 OpenText and EnCase are trademarks of OpenText Corporation. This page is an independent reference and is not affiliated with or endorsed by OpenText. Feature availability and menu labels may differ between EnCase versions, so consult the release notes for your installed build.
 
 <!-- m:f7e0f32707 -->
+
